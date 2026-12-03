@@ -20,6 +20,7 @@ Supervisor: Dr. Jamal Hussain shah
 | [Lab 06](Lab_06/) | Landmark recognition with SIFT features and geometric verification | Landmark photographs | Complete |
 | [Lab Mid](Lab_Mid/) | Lab mid exam: HOG + SVM vs grid SIFT + SVM, robustness to rotation and noise | BloodMNIST (4 classes) | Complete |
 | [Lab 12](Lab_12/) | CNN feature visualization by hand, parameter audit of two CNNs, critical analysis | Synthetic facade image plus a real photo | Complete |
+| [Lab 13](Lab_13/) | ViT vs CNN, inductive bias, patch shuffling and self-attention | CIFAR-10, 4 classes | Complete |
 | [Lab Assignment 03](Lab_Assignment_03/) | Regression algorithm comparison: linear, decision tree, random forest, KNN, MLP, XGBoost | Synthetic house-price data (1000 rows, 6 features) | Complete |
 
 ---
@@ -63,6 +64,19 @@ Notebook, results, and paper: [`Lab_05/`](Lab_05/).
 Compares query-image SIFT descriptors with a five-landmark reference database, rejects weak matches, and evaluates rotation, scale, brightness, viewpoint, and unknown-landmark cases. The supplied results recognize 5 of 25 known queries and reject both unknown queries, showing that the current system needs stronger coverage for four landmarks.
 
 Notebook, database, tests, saved outputs, and report: [`Lab_06/`](Lab_06/).
+
+## Lab 13: Vision Transformer vs CNN (CIFAR-10, 4 classes)
+
+Trains a small CNN and a Mini Vision Transformer on the same balanced 4-class CIFAR-10 subset, then tests both again on a patch-shuffled copy of the test set where each image is cut into a 4 x 4 grid of 8 x 8 blocks and the blocks are permuted.
+
+**Headline result:** the CNN scored higher on the clean test set but lost 23.00 points once the blocks were shuffled. The Mini-ViT lost 1.20 points, using a fifth of the parameters. The CNN's flatten-and-linear head is tied to fixed spatial positions, while each shuffled block holds four whole ViT patches, so the tokens the ViT reads barely change.
+
+| Model | Params | Original | Shuffled | Drop |
+|---|---|---|---|---|
+| Model A (CNN) | 101,444 | 69.00% | 46.00% | 23.00 pp |
+| Model B (Mini-ViT) | 20,964 | 61.80% | 60.60% | 1.20 pp |
+
+Notebook, results table and figures: [`Lab_13/`](Lab_13/). Written answers: [`Lab_13/ANSWERS.md`](Lab_13/ANSWERS.md).
 
 ---
 
@@ -113,6 +127,11 @@ Computer-Vision-/
 ├── Lab_12/
 │   ├── CNN_Feature_Visualization_Parameter_Audit.ipynb
 │   └── README.md
+├── Lab_13/
+│   ├── Lab13_ViT_vs_CNN.ipynb
+│   ├── README.md
+│   ├── ANSWERS.md
+│   └── results/
 ├── Lab_Assignment_03/
 │   └── Regression_Algorithms_Comparison.ipynb
 └── Lab_Mid/

@@ -1,0 +1,6 @@
+Evaluation Metric,Model A (CNN),Model B (Mini-ViT)
+Total Trainable Parameters,"101,444","20,964"
+Training Time (10 Epochs),15.35 s,31.09 s
+Accuracy on Original Test Set (%),69.00,61.80
+Accuracy on Patch-Shuffled Test Set (%),46.00,60.60
+Accuracy Drop (Δ%),23.00,1.20
