@@ -55,7 +55,7 @@ Notebook, full 18-row table and figures: [`Lab_02/`](Lab_02/). Written answers: 
 
 ## Lab 05: HOG-Based Industrial Defect Detection
 
-Uses HOG features with an RBF-SVM and random forest for binary normal/defective classification and six-class steel defect recognition. In the saved run, the SVM achieved 76.80% binary accuracy and 81.67% six-class accuracy. Robustness and product-level inspection outputs are not saved yet.
+Uses HOG features with an RBF-SVM and random forest for binary normal/defective classification and six-class steel defect recognition. In the saved run, the SVM reached 76.80% binary accuracy and 81.67% six-class accuracy. The notebook also includes code for a robustness test (brightness, noise, rotation, blur), a product-level accept/reject module and a webcam prototype. Those parts were not run, so this lab reports only the classification results.
 
 Notebook, results, and paper: [`Lab_05/`](Lab_05/).
 
