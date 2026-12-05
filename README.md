@@ -4,7 +4,7 @@ Lab work for the Computer Vision course, BS Artificial Intelligence.
 
 **Haider Mushtaq** (FA23-BAI-044)
 COMSATS University Islamabad, Wah Campus
-Supervisor: Dr. Jamal Hussain shah
+Supervisor: Dr. Jamal Hussain Shah
 
 
 
