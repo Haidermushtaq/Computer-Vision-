@@ -21,6 +21,7 @@ Supervisor: Dr. Jamal Hussain Shah
 | [Lab Mid](Lab_Mid/) | Lab mid exam: HOG + SVM vs grid SIFT + SVM, robustness to rotation and noise | BloodMNIST (4 classes) | Complete |
 | [Lab 12](Lab_12/) | CNN feature visualization by hand, parameter audit of two CNNs, critical analysis | Synthetic facade image plus a real photo | Complete |
 | [Lab 13](Lab_13/) | ViT vs CNN, inductive bias, patch shuffling and self-attention | CIFAR-10, 4 classes | Complete |
+| [Lab 14](Lab_14/) | Final lab assessment: multi-scale ulcer detection under specular reflections, classical vs YOLO11s vs RT-DETR | Ulcer endoscopy images, YOLO format | Complete |
 | [Lab Assignment 03](Lab_Assignment_03/) | Regression algorithm comparison: linear, decision tree, random forest, KNN, MLP, XGBoost | Synthetic house-price data (1000 rows, 6 features) | Complete |
 
 ---
@@ -133,6 +134,10 @@ Computer-Vision-/
 │   ├── README.md
 │   ├── ANSWERS.md
 │   └── results/
+├── Lab_14/
+│   ├── Ulcer_Detection_Final_Lab.ipynb
+│   ├── README.md
+│   └── ANSWERS.md
 ├── Lab_Assignment_03/
 │   └── Regression_Algorithms_Comparison.ipynb
 └── Lab_Mid/
